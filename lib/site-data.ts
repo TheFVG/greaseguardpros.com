@@ -16,7 +16,7 @@ export type SeoPage = {
 export const SITE_NAME = "Grease Guard Pros";
 export const DEFAULT_SITE_URL = "https://greaseguardpros.com";
 export const PHONE_DISPLAY = "1-888-328-8990";
-export const PHONE_E164 = "+18883208990";
+export const PHONE_E164 = "+18883288990";
 
 export const SEO_PAGES: SeoPage[] = [
   {
